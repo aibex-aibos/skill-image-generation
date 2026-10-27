@@ -107,6 +107,7 @@ Ein Prompt-Memo ohne Bild (kein Ja, oder Übergabe von Hand noch offen) wird all
 
 ## Grenzen
 
+- Das Prompt-Memo wird ohne vorherige Rückfrage geschrieben und wie ein Memo committet; der Aufruf ist der Auftrag. Das Ja in Schritt 3 gilt dem Erzeugen des Bildes.
 - Ein Ja vor jedem Erzeugen; das Senden an OpenAI verbraucht Kontingent des ChatGPT-Plans.
 - Keine Schleifen ohne Zustimmung; jede neue Fassung ist ein Folge-Prompt-Memo.
 - Nichts überschreiben, weder Prompt-Memos noch Bilder; committete Prompt-Memos nicht mehr ändern.
