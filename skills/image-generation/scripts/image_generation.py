@@ -47,7 +47,7 @@ def projekt_pruefen(projekt):
     """Projektordner mit @/ als Path, sonst Fehler."""
     pfad = Path(projekt).expanduser().resolve()
     if not (pfad / "@").is_dir():
-        raise Fehler(f"{pfad} ist kein AIOS-Projekt (kein Ordner @/).")
+        raise Fehler(f"{pfad} ist kein AIBOS-Projekt (kein Ordner @/).")
     return pfad
 
 

@@ -1,6 +1,6 @@
 # skill-image-generation
 
-Paket von AIbex AIOS mit dem Skill `image-generation`, Version 0.1.0.
+Paket von AIbex AIBOS mit dem Skill `image-generation`, Version 0.2.0.
 
 Der Skill erstellt Bilder in Arbeitsteilung: **Claude Code** schreibt ein Prompt-Memo und prüft das Ergebnis, **Codex** (die Codex CLI von ChatGPT) erzeugt das Bild. Im Projekt entstehen zwei Dateien mit derselben Nummer:
 
@@ -11,7 +11,7 @@ Vor jedem Erzeugen zeigt der Skill das Prompt-Memo und fragt nach. Danach prüft
 
 ## Voraussetzungen
 
-- ein Projekt in einem mit AIbex AIOS aktivierten Vault (ein Ordner mit `@/`);
+- ein Projekt in einem mit AIbex AIBOS aktivierten Vault (ein Ordner mit `@/`);
 - für das automatische Erzeugen: die **ChatGPT-App** für macOS mit Codex (oder `codex` im `PATH`), angemeldet, mit eingeschalteter Bildgenerierung. Ohne Codex bietet der Skill die **Übergabe von Hand** an: Er zeigt den Prompt in einer Kopierbox, du erzeugst das Bild in ChatGPT und legst es in `@Image/` ab.
 
 Ein API-Schlüssel ist nicht nötig; Codex nutzt die Anmeldung bei ChatGPT. Jedes Bild verbraucht Kontingent des ChatGPT-Plans.
@@ -19,7 +19,7 @@ Ein API-Schlüssel ist nicht nötig; Codex nutzt die Anmeldung bei ChatGPT. Jede
 ## Holen
 
 ```bash
-aios --fetch skill-image-generation
+aibos --fetch skill-image-generation
 ```
 
 Der Skill ist ab dem nächsten Chat verfügbar.

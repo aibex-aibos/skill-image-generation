@@ -1,6 +1,6 @@
 ---
 name: image-generation
-version: 0.1.1
+version: 0.2.0
 description: >
   Erstellt ein Bild in Arbeitsteilung: schreibt ein Prompt-Memo in @Prompt/, lässt das Bild
   nach einem Ja von Codex (ChatGPT) erzeugen und in @Image/ mit derselben Nummer ablegen,
@@ -32,7 +32,7 @@ Claude Code schreibt das **Prompt-Memo** und prüft das Ergebnis; **Codex** (die
 | vorhandenes Prompt-Memo | Pfad oder Nummer eines Prompt-Memos in `@Prompt/`, auch beim Aufruf durch einen anderen Skill | Schritt 3 |
 | Übergabe von Hand | „von Hand" oder „ohne Codex" in der Anfrage | merken; gilt in Schritt 4 |
 
-- Fehlt `<P>/@/`: nichts anlegen. Melde: „Bilder entstehen in einem AIOS-Projekt (Ordner mit `@/`), weil Prompt-Memo und Bild in `@Prompt/` und `@Image/` liegen. Soll ich diesen Ordner mit `/aios-init` initialisieren?" Ende.
+- Fehlt `<P>/@/`: nichts anlegen. Melde: „Bilder entstehen in einem AIBOS-Projekt (Ordner mit `@/`), weil Prompt-Memo und Bild in `@Prompt/` und `@Image/` liegen. Soll ich diesen Ordner mit `/aibos-init` initialisieren?" Ende.
 - Frage **nicht** nach Bildart oder Stil. Nennt der User Vorgaben (Stil, Stilvorlage, Format, Texte), übernimm sie ins Prompt-Memo.
 - Hat ein genanntes Prompt-Memo schon ein Bild (Datei mit derselben Nummer in `@Image/`): kein zweites Bild unter anderer Nummer. Schlage ein Folge-Prompt-Memo mit Anlass „erneut erzeugen" vor; bei Ja weiter mit Schritt 2 für das Folge-Prompt-Memo.
 
