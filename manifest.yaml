@@ -1,5 +1,5 @@
 name: skill-image-generation
-version: 0.2.0-rc1
+version: 0.2.0
 type: skill
 description: Erstellt Bilder in Arbeitsteilung — Claude Code schreibt das Prompt-Memo und prüft, Codex (ChatGPT) erzeugt das Bild
 requires:
