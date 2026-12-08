@@ -1,9 +1,9 @@
 name: skill-image-generation
-version: 0.2.0
+version: 0.2.1
 type: skill
 description: Erstellt Bilder in Arbeitsteilung — Claude Code schreibt das Prompt-Memo und prüft, Codex (ChatGPT) erzeugt das Bild
 requires:
-  aibos: ">=0.7,<0.8"
+  aibos: ">=0.7,<1.0"
 contents:
   skills: [image-generation]
 license: Apache-2.0

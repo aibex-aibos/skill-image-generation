@@ -1,6 +1,6 @@
 # skill-image-generation
 
-Paket von AIbex AIBOS mit dem Skill `image-generation`, Version 0.2.0.
+Paket von AIbex AIBOS mit dem Skill `image-generation`, Version 0.2.1.
 
 Der Skill erstellt Bilder in Arbeitsteilung: **Claude Code** schreibt ein Prompt-Memo und prüft das Ergebnis, **Codex** (die Codex CLI von ChatGPT) erzeugt das Bild. Im Projekt entstehen zwei Dateien mit derselben Nummer:
 

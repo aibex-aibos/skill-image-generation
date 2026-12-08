@@ -1,6 +1,6 @@
 ---
 name: image-generation
-version: 0.2.0
+version: 0.2.1
 description: >
   Erstellt ein Bild in Arbeitsteilung: schreibt ein Prompt-Memo in @Prompt/, lässt das Bild
   nach einem Ja von Codex (ChatGPT) erzeugen und in @Image/ mit derselben Nummer ablegen,
